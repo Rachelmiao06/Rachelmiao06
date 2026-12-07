@@ -3,8 +3,8 @@
 📒 [LLM Study Notebook](https://github.com/Rachelmiao06/llm-study-notebook) · [Live site](https://llm-study-notebook.vercel.app)<br>
 **A study room for my personal Wikipedia, and a personal Strava for my AI workflows.** Starting from Andrej Karpathy's LLM Wiki, the Notebook turns my Obsidian vault into **a place to study**, with diagrams, topic hubs and a map of what I've learned. My Claude shows the skills I've set up as little offices with example requests to copy. On my private copy, it also keeps **a record of what ran, what worked and where I stepped in**, so I can run **personal error analysis** on how I use AI.
 
-▶️ [FlowQ](https://github.com/Rachelmiao06/own-pace) · [Watch the demo](https://github.com/Rachelmiao06/own-pace/blob/main/docs/demo/fitq-demo-30s.mp4)<br>
-**FlowQ is a Chrome extension that splits YouTube workout videos into individual moves you can edit.** Skip the intro, drag moves into a new order, repeat a stretch, or change the speed of a single move. Save your version, schedule it in My Week, and follow along on your phone.
+▶️ [FitQ](https://github.com/Rachelmiao06/own-pace) · [Watch the demo](https://github.com/Rachelmiao06/Rachelmiao06/blob/main/demo/fitq-walkthrough.mp4)<br>
+**FitQ is a Chrome extension that splits YouTube workout videos into individual moves you can edit.** Skip the intro, drag moves into a new order, repeat a stretch, or change the speed of a single move. Save your version, schedule it in My Week, and follow along on your phone.
 
 ## 🧪 Small experimental projects
 
